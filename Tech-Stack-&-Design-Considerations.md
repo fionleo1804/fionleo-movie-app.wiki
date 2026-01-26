@@ -11,3 +11,9 @@ The choice of technology was driven by the need for scalability, performance, an
 3. Tailwind CSS
 
 > Enables Rapid Prototyping through utility classes, eliminating the need to write custom CSS from scratch. It ensures a consistent design system while keeping the final CSS bundle small.
+
+**Key Assumptions & Design Decisions**
+
+* Client vs. Server: Interactive elements like the movie list use "use client" for state management (sorting, infinite scroll). Static-heavy detail pages use Server Components for performance.
+* Resilience: The SafeImage component was designed to prevent "broken image" icons, which is critical when relying on third-party APIs like TMDB.
+* Performance: AbortControllers are used in server-side fetches to prevent long-hanging requests from blocking the main thread.
