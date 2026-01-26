@@ -1,0 +1,2 @@
+For the Movie Detail page, I utilized Server-Side Rendering (SSR).
+* By fetching metadata on the server, the page is fully pre-rendered. This makes the app SEO-friendly and ensures the user sees the synopsis and other information immediately without a client-side loading state.
