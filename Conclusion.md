@@ -1,0 +1,1 @@
+This architecture balances Modern UX (infinite scroll, smooth transitions) with Production Reliability (type safety, server-side data fetching). By leveraging the "best of breed" tools in 2026, the application remains scalable and highly performant for movie enthusiasts across all devices.
