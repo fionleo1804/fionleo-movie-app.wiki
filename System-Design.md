@@ -26,6 +26,19 @@ User (Browser) <--> Frontend (Next.js/Tailwind/TypeScript + PWA - @ducanh2912/ne
 * PWA Layer
     * Service Worker for offline caching, push notifications and app installation.
 
+**Caching & Offline Strategy**
+
+The offline support in this project is selective and not globally.
+
+* Static assets (from the public folder), and selected routes are cached using the Service Worker.
+* Movie listing that were previously visited may be accessible while offline with limitation features.
+* Dynamic movie detail pages rely on live API requests and are not cached by default.
+
+As a result:
+
+* Application shell (frame of application) and UI can still load offline.
+* Movie detail page may display an offline state when accessed without a network connection or no server is serving the application.
+
 **Data Flow**
 
 1. User loads the app > frontend fetches initial movie list from TMDB API.
