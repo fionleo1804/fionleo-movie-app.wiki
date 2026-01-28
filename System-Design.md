@@ -53,6 +53,10 @@ As a result:
 * **Performance**: Next.js SSR / SSG + PWA ensures fast load and offline browsing.
 * **Extensibility**: Sorting, push notifications and future features can be added without redesign.
 * **PWA advantages**: Installable on desktop & mobile, offline persistence, real-time notifications (with platform limitations).
+* **Caching approach**:
+    * Selective caching avoids overusing client storage.
+    * To keep the app lightweight, we only cache basic files and pages you have already visited.
+    * To ensure the information is always accurate and up to date, movie details are not saved permanently.
 
 **Notes:**
 * SafeImage enures robust poster display in all cases.
