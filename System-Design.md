@@ -2,9 +2,13 @@
 
 Describe the architecture, components, and data flow.
 
+***
+
 **Architecture**
 
 User (Browser) <--> Frontend (Next.js/Tailwind/TypeScript + PWA - @ducanh2912/next-pwa) <--> Movie API
+
+***
 
 **Components & Responsibilities**
 
@@ -26,6 +30,8 @@ User (Browser) <--> Frontend (Next.js/Tailwind/TypeScript + PWA - @ducanh2912/ne
 * PWA Layer
     * Service Worker for offline caching, push notifications and app installation.
 
+***
+
 **Caching & Offline Strategy**
 
 The offline support in this project is selective and not globally.
@@ -39,6 +45,28 @@ As a result:
 * Application shell (frame of application) and UI can still load offline.
 * Movie detail page may display an offline state when accessed without a network connection or no server is serving the application.
 
+***
+
+**Assumptions & Design Considerations**
+
+* Assumptions:
+    * TMDB API responses are consistent and available
+    * Users prioritize sorting over search/filter
+    * Users may occasionally access the application offline
+    * Push notifications are mainly for desktop and Android users
+
+* Design Considerations:
+    * Selective caching to balance the offline support and storage usage
+    * SafeImage to ensures robust UI even when poster images fail to load
+    * Infinite scroll chosen for smooth UX over pagination
+    * Next.js & PWA to provides SSR/SSG performance, offline capability and installable app features
+    * Trade-offs considered:
+        * Offline support vs storage size
+        * Push notifications vs iOS limitations
+        * Dynamic routes vs pre-rendering
+
+***
+
 **Data Flow**
 
 1. User loads the app > frontend fetches initial movie list from TMDB API.
@@ -46,6 +74,8 @@ As a result:
 3. User select sorting options > frontend reorders movies dynamically.
 4. Service Worker caches the fetched movie data for offline access.
 5. Push notifications notify users of updates on desktop and mobile devices.
+
+***
 
 **Justification (Why this architecture?)**
 
@@ -58,10 +88,9 @@ As a result:
     * To keep the app lightweight, we only cache basic files and pages you have already visited.
     * To ensure the information is always accurate and up to date, movie details are not saved permanently.
 
+***
+
 **Notes:**
 * SafeImage enures robust poster display in all cases.
 * MovieCard uses SafeImage internally.
 * Push notifications not applicable for iOS devices.
-
-
-
