@@ -61,6 +61,7 @@ As a result:
 **Notes:**
 * SafeImage enures robust poster display in all cases.
 * MovieCard uses SafeImage internally.
+* Push notifications not applicable for iOS devices.
 
 
 
