@@ -1,0 +1,5 @@
+* To have clear separation between UI, API and caching logic.
+* For PWA to handles offline caching, installation and notifications.
+* TMDB API setup is flexible, so we can makes any changes or custom caching easily.
+* Infinite scroll improves UX while keeping performance high.
+* Wiki mirrors **user story** → **system design** → **tech** → **limitations** → **conclusion**, making it easy to read.
