@@ -1,14 +1,29 @@
-How the architecture is structured and how the system works
+**Purpose**
 
-* High-level Architecture Diagram: User <--> Frontend (Next.js) <--> Movie API
-> The architecture separates the system into 3 main components:
-> 1. User (Browser):
->> * Views movie cards rendered by the app.
->> * Interacts with the UI by scrolling through movie lists.
-> 2. Frontend (Next.js): 
->> * Handles page rendering (Server-Side Rendering or Static Generation).
->> * Fetches movie data from the API and renders it dynamically.
->> * Displays movie cards with images and basic details.
->> * Allows sorting (e.g., by popularity or release date).
-> 3. Movie API (TMDB):
->> * Provides movie metadata: title, poster image, release date, and other details.
+Describe the architecture, components, and data flow.
+
+**Architecture**
+
+User (Browser) <--> Frontend (Next.js/Tailwind/TypeScript + PWA - @ducanh2912/next-pwa) <--> Movie API
+
+**Components & Responsibilities**
+
+* Frontend
+    * To render the movie list and each movie displayed using MovieCard component (reuse).
+    * Implemented infinite scroll and sorting by popularity / rating.
+    * Provides offline caching, push notifications (desktop & mobile) and app installation.
+
+* Movie API
+    * Provides movie metadata: title, poster, rating, release date.
+    * More info: [TMDB API](https://developer.themoviedb.org/docs/getting-started)
+
+* MovieCard Component
+    * Displays individual movie details: poster/backdrop image, title, release date, and rating (average).
+
+* SafeImage Component
+    * Handles images safely; provide fallback image if the poster URL is missing or fails to load, ensures UI doesn't break.
+
+* PWA Layer
+    * Service Worker for offline caching, push notifications and app installation.
+
+
