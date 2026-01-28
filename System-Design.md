@@ -36,10 +36,10 @@ User (Browser) <--> Frontend (Next.js/Tailwind/TypeScript + PWA - @ducanh2912/ne
 
 **Justification (Why this architecture?)**
 
-* Separation of concerns: Frontend handles UI & caching, API handles data.
-* Performance: Next.js SSR / SSG + PWA ensures fast load and offline browsing.
-* Extensibility: Sorting, push notifications and future features can be added without redesign.
-* PWA advantages: Installable on desktop & mobile, offline persistence, real-time notifications (with platform limitations).
+* **Separation of concerns**: Frontend handles UI & caching, API handles data.
+* **Performance**: Next.js SSR / SSG + PWA ensures fast load and offline browsing.
+* **Extensibility**: Sorting, push notifications and future features can be added without redesign.
+* **PWA advantages**: Installable on desktop & mobile, offline persistence, real-time notifications (with platform limitations).
 
 
 
