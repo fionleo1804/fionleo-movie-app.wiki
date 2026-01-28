@@ -41,6 +41,9 @@ User (Browser) <--> Frontend (Next.js/Tailwind/TypeScript + PWA - @ducanh2912/ne
 * **Extensibility**: Sorting, push notifications and future features can be added without redesign.
 * **PWA advantages**: Installable on desktop & mobile, offline persistence, real-time notifications (with platform limitations).
 
+**Notes:**
+* SafeImage enures robust poster display in all cases.
+* MovieCard uses SafeImage internally.
 
 
 
