@@ -1,9 +1,11 @@
-The Home Page (page.tsx) serves as the primary entry point, focusing on user engagement and performance.
+Purpose: Introduce the project and summarize its goals.
 
-* Infinite Scrolling: Utilizes react-infinite-scroll-component to fetch and append movie data as the user scrolls, avoiding the need for manual pagination.
+**Content Outline:**
 
-* Responsive Grid: A mobile-first grid layout that scales from 2 columns on mobile to 5 columns on large screens.
+* Project name & brief description
+> The current project is a Progressive Web App (PWA) designed for movie discovery and exploration up-to-date. It allows users to browse and sort movies with a fast, responsive and offline-friendly experience.
 
-* Pull-to-Refresh: Includes a mobile-optimized refresh function to fetch the latest movie data.
-
-* Skeleton Loading: While not explicitly detailed in the snippet, the code maps 10 empty items to provide a loading state until data is retrieved.
+* Key features:
+> * Movie discovery: Browse popular movies and sort by rating or popularity.
+> * Progressive Web App (PWA) support: Installable on mobile and desktop, with app-like performance.
+> * Offline caching via service worker: Service worker caches static assets and recent movie data for offline browsing.
