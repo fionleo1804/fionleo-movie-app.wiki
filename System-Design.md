@@ -26,4 +26,21 @@ User (Browser) <--> Frontend (Next.js/Tailwind/TypeScript + PWA - @ducanh2912/ne
 * PWA Layer
     * Service Worker for offline caching, push notifications and app installation.
 
+**Data Flow**
+
+1. User loads the app > frontend fetches initial movie list from TMDB API.
+2. Movies are displayed as MovieCards in infinite scroll.
+3. User select sorting options > frontend reorders movies dynamically.
+4. Service Worker caches the fetched movie data for offline access.
+5. Push notifications notify users of updates on desktop and mobile devices.
+
+**Justification (Why this architecture?)**
+
+* Separation of concerns: Frontend handles UI & caching, API handles data.
+* Performance: Next.js SSR / SSG + PWA ensures fast load and offline browsing.
+* Extensibility: Sorting, push notifications and future features can be added without redesign.
+* PWA advantages: Installable on desktop & mobile, offline persistence, real-time notifications (with platform limitations).
+
+
+
 
