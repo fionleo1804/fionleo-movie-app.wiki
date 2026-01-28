@@ -37,12 +37,12 @@ User (Browser) <--> Frontend (Next.js/Tailwind/TypeScript + PWA - @ducanh2912/ne
 The offline support in this project is selective and not globally.
 
 * Static assets (from the public folder), and selected routes are cached using the Service Worker.
-* Movie listing that were previously visited may be accessible while offline with limitation features.
+* Previously visited movie listing pages may be accessible offline with limited functionality.
 * Dynamic movie detail pages rely on live API requests and are not cached by default.
 
 As a result:
 
-* Application shell (frame of application) and UI can still load offline.
+* Application shell refers to the basic UI structure (layout, navigation, and styling) that loads even when offline.
 * Movie detail page may display an offline state when accessed without a network connection or no server is serving the application.
 
 ***
@@ -59,7 +59,7 @@ As a result:
     * Selective caching to balance the offline support and storage usage
     * SafeImage to ensures robust UI even when poster images fail to load
     * Infinite scroll chosen for smooth UX over pagination
-    * Next.js & PWA to provides SSR/SSG performance, offline capability and installable app features
+    * Next.js & PWA to provides SSR/SSG benefits, offline capability and installable app features
     * Trade-offs considered:
         * Offline support vs storage size
         * Push notifications vs iOS limitations
@@ -90,7 +90,19 @@ As a result:
 
 ***
 
+**State Management Decision**
+
+Global state management library such as Redux was intentionally not introduced in this project.
+
+Reasons:
+
+* To keep it simple because the current application only managing basic page-level logic like sorting and loading.
+* Current application does not have any complex shared state or cross-page synchronization required.
+* If develop using Redux would be overkill (too much "extra" code) and unnecessary complexity for current needs.
+
+***
+
 **Notes:**
-* SafeImage enures robust poster display in all cases.
+* SafeImage ensures robust poster display in all cases.
 * MovieCard uses SafeImage internally.
 * Push notifications not applicable for iOS devices.
