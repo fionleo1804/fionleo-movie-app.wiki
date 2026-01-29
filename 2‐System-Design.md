@@ -1,6 +1,6 @@
 **Purpose**
 
-Describe the architecture, components, and data flow.
+Describe the architecture, components, data flow and more.
 
 ***
 
