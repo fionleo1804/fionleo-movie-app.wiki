@@ -1,7 +1,7 @@
 **Current Limitations:**
 
 * **No Search:** Only sort movies by popularity or rating, but can’t type in a specific name to search yet.
-* Manual Alerts:**** Notifications do not trigger automatically.
+* **Manual Alerts:** Notifications do not trigger automatically.
 * **Apple/iOS Issues:** Push notifications don’t work on iPhones/iPads (this is a limit set by Apple, not the app).
 * **Need Permission:** Currently did not prompt for enable notification unless you click "Allow" when the browser asks.
 * **TMDB Dependent:** If the movie database (TMDB) goes down, the app won't have any new movies to show.
