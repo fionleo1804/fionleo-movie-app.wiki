@@ -10,6 +10,17 @@ User (Browser) <--> Frontend (Next.js/Tailwind/TypeScript + PWA - @ducanh2912/ne
 
 ***
 
+**Push Notifications (Current Manual Logic)**
+
+Because we don't have a separate notification server yet, we use a "Manual Trigger" setup:
+
+* Permission: The app asks the user if they want to see alerts.
+* The Listener: The Service Worker waits for a "Push" signal.
+* The Trigger: A developer sends a message through Chrome DevTools / Postman (required signature).
+* The Result: The Service Worker catches the message and shows a pop-up on the user's screen.
+
+***
+
 **Components & Responsibilities**
 
 * Frontend
