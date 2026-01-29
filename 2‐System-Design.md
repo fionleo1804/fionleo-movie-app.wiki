@@ -6,6 +6,8 @@ Describe the architecture, components, data flow and more.
 
 **Architecture**
 
+The application uses a modern web architecture optimized for speed and reliability.
+
 User (Browser) <--> Frontend (Next.js/Tailwind/TypeScript + PWA - @ducanh2912/next-pwa) <--> Movie API
 
 ***
