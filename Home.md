@@ -2,7 +2,7 @@
 
 Introduce the project and summarize its goals.
 
-**Project Name & Description**
+**Description**
 
 This is a high-performance Progressive Web App (PWA) for discovering movies. Built with Next.js 16, Typescript, and Tailwind CSS which provides a smooth, app-link experience on both desktop and mobile devices.
 
